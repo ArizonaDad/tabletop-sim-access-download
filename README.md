@@ -11,7 +11,7 @@ under Assets.
 ## What you need
 
 - Windows 10 or 11, 64-bit.
-- Tabletop Simulator, bought and installed through Steam.
+- Tabletop Simulator, bought and installed through Steam, with its update of December 2026 (version 20).
 - JAWS or NVDA running.
 
 The zip holds everything else: BepInEx 5 (the mod loader the mod runs in), the mod, and the screen reader libraries.
@@ -40,7 +40,8 @@ removes the mod, and BepInEx too if you type Y.
    https://steamcommunity.com/sharedfiles/filedetails/?id=2035047404
 2. One player hosts: Create, Multiplayer, then search the Games list for Legendary Encounters and load it. Control
    Shift F lists your Steam friends; Enter invites one.
-3. The other player accepts with Control Shift J, or finds the room with Join.
+3. The other player presses Control Shift J, which lists friends whose games can be joined, and presses Enter on one.
+   Or they find the room with Join.
 4. Control Shift S lists the seats; Enter takes one. Taking a seat starts the guided setup, a step at a time.
    Control Shift B is the game's menu.
 
