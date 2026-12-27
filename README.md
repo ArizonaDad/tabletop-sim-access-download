@@ -13,7 +13,8 @@ That link always gives the newest version. Older versions are on the Releases pa
 
 - Windows 10 or 11, 64-bit.
 - Tabletop Simulator, bought and installed through Steam, with its update of December 2026 (version 20).
-- JAWS or NVDA running.
+- JAWS or NVDA running. The mod speaks through whichever one you use, also when you start it after the game. Only when no screen
+  reader is running does it use Windows' own voice. At a table, Escape opens the game's menu, where "Tabletop Sim Access status" says which one it speaks through.
 
 The zip holds everything else: BepInEx 5 (the mod loader the mod runs in), the mod, and the screen reader libraries.
 
