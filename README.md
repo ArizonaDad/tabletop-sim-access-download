@@ -38,7 +38,7 @@ and then lets the game open. Without internet the game just opens. To turn this 
 also looks whether Steam has an update of Tabletop Simulator waiting. If so, it says so, the game closes, Steam updates it, and the
 game opens again by itself; `UpdateGame = false` in the same file turns that off. Version 0.5.0
 and older cannot update themselves: extract the new zip and run Install Tabletop Sim Access once more. To remove the mod, run **Uninstall Tabletop Sim Access**: it
-removes the mod, and BepInEx too if you type Y.
+removes the mod, the older version of the game if the mod put it beside yours, and BepInEx too if you type Y.
 
 ## Playing Legendary Encounters together
 
