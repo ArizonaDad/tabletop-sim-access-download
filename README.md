@@ -34,7 +34,9 @@ first time. F1 anywhere in the game says where you are and the keys there.
 
 The mod updates itself: each time you open the game it looks for a newer version and, if there is one, says so, puts it in
 and then lets the game open. Without internet the game just opens. To turn this off, open
-`BepInEx\config\ttsaccess.plugin.cfg` in the game folder and change `AutoUpdate = true` to `AutoUpdate = false`. Version 0.5.0
+`BepInEx\config\ttsaccess.plugin.cfg` in the game folder and change `AutoUpdate = true` to `AutoUpdate = false`. The mod
+also looks whether Steam has an update of Tabletop Simulator waiting. If so, it says so, the game closes, Steam updates it, and the
+game opens again by itself; `UpdateGame = false` in the same file turns that off. Version 0.5.0
 and older cannot update themselves: extract the new zip and run Install Tabletop Sim Access once more. To remove the mod, run **Uninstall Tabletop Sim Access**: it
 removes the mod, and BepInEx too if you type Y.
 
